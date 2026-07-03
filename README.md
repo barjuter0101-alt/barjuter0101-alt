@@ -1,16 +1,13 @@
-## Hi there 👋
+# Halo! 👋 Saya barjuter0101-alt
 
-<!--
-**barjuter0101-alt/barjuter0101-alt** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Alternate account untuk eksplorasi dan eksperimen. Saya suka mencoba hal-hal baru di dunia programming.
 
-Here are some ideas to get you started:
+## 🧪 Experimenting With
+- GitHub features
+- Different programming languages
+- Open source tools
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## ⚡ Fun Fact
+Tidak ada yang sia-sia dalam belajar coding, semua error adalah pelajaran!
+
+*"Try, fail, learn, repeat!"* 🔄
